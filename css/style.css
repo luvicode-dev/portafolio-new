@@ -1,4 +1,4 @@
-:root{
+:root {
     --fondo: #f7f9f8;
     --texto: #1f2a2a;
     --acento: #00bf63;
@@ -15,13 +15,14 @@
     --sans: "Lato", "Segoe UI", system-ui, sans-serif;
     --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
 
-
-
 }
 
-body{
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    background: var(--fondo);
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--sans);
     color: var(--texto);
     line-height: 1.6;
     max-width: 45rem;
@@ -29,6 +30,92 @@ body{
     padding: 1.5rem;
 }
 
-a{
+header {
+    
+}
+
+
+h1,
+h2,
+h3 {
+    font-family: var(--mono);
+}
+
+section {
+    margin-top: 3rem;
+}
+
+a {
     color: var(--acento);
+}
+
+a:focus-visible {
+    outline: auto;
+    color: #0F172A;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.boton {
+    color: var(--on-green);
+    background-color: var(--green-dark);
+    border-radius: 1rem;
+    display: inline-block;
+    padding: 1rem;
+    border: 2px solid var(--green-dark);
+    transition: 0.2s ease;
+
+}
+
+.boton:hover {
+    background-color: var(--fondo);
+    color: var(--texto);
+
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+    gap: 1rem;
+}
+
+.tarjetas article {
+    background-color: var(--panel);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 1rem;
+
+
+}
+
+.portada {
+    padding: 4rem 0;
+   
+
+}
+
+.portada h2 {
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    line-height: 1.1;
+}
+
+.servicios {
+   
+}
+
+.proyectos {
+    
+}
+
+.skill h4 {
+    margin: 0.5rem 0 0.25rem;
+}
+
+.skill p {
+    margin: 0;
 }
