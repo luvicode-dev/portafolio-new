@@ -1,22 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi portafolio</title>
+    <meta name="description" content="Luvicode : desarrollo de landing pages, aplicaciones web y tiendas en línea.">
+    <meta property="og:title" content="Luvicode | Desarrollo web">
+    <meta property="og:description" content="Creo páginas web que ayudan a tu negocio a crecer ">
+    <title>Luvicode | Desarrollo web</title>
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/img/luvi.png">
 </head>
+
 <body>
     <header>
         <h1>Luvicode</h1>
+        <nav>
+            <a href="#sobre_mi">Sobre mí</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
     </header>
 
     <main>
-        <section id="sobre_mi">
-            <h2>Sobre mí</h2>
-            <p>Desarrollador de soluciones</p>
+        <section id="sobre_mi" class="portada">
+            <h2>Creo páginas web que ayudan a tu negocio a crecer</h2>
+            <p>Soy Luvicode, desarrollador de soluciones web.</p>
+            <a href="#contacto" class="boton">Cotiza tu proyecto</a>
         </section>
-        <section id="servicios">
+        <section id="servicios" class="servicios">
             <h2>Mis servicios</h2>
             <ul id="lista_servicios">
                 <li>Landing Page</li>
@@ -25,38 +39,105 @@
                 <li>Ecommerce Core</li>
             </ul>
         </section>
-        <section id="proyectos">
+
+        <section id="proyectos" class="proyectos">
             <h2>Proyectos</h2>
-            <article>
-                <h3>Nombre del proyecto</h3>
-                <p>Qué problema resuelve</p>
-                <a href="#" target="_blank" rel="noopener">Ver Proyecto</a>
-            </article>
-            <article>
-                 <h3>Nombre del proyecto</h3>
-                <p>Qué problema resuelve</p>
-                <a href="#" target="_blank" rel="noopener">Ver Proyecto</a>
-            </article>
+
+            <div class="tarjetas">
+
+                <article>
+                    <h3>Nombre del proyecto</h3>
+                    <p>Qué problema resuelve</p>
+                    <a href="#" target="_blank" rel="noopener">Ver Proyecto</a>
+                </article>
+                <article>
+                    <h3>Nombre del proyecto</h3>
+                    <p>Qué problema resuelve</p>
+                    <a href="#" target="_blank" rel="noopener">Ver Proyecto</a>
+                </article>
+
+
+            </div>
+        </section>
+
+        <section class="habilidades" id="habilidades">
+            <h2>Habilidades</h2>
+        
+            <h3>Frontend</h3>
+            <div class="tarjetas">
+                <article class="skill">
+                    <img src="img/astro.svg" alt="" width="40" height="40">
+                    <h4>Astro</h4>
+                    <p>Sitios rápidos y enfocados en el contenido.</p>
+                </article>
+                <article class="skill">
+                    <img src="img/react.svg" alt="" width="40" height="40">
+                    <h4>React</h4>
+                    <p>Interfaces interactivas hechas con componentes.</p>
+                </article>
+            </div>
+
+            <h3>Backend</h3>
+            <div class="tarjetas">
+                <article class="skill">
+                    <img src="img/java.svg" alt="" width="40" height="40">
+                    <h4>Java</h4>
+                    <p>Aplicaciones robustas del lado del servidor.</p>
+                </article>
+                <article class="skill">
+                    <img src="img/php.svg" alt="" width="40" height="40">
+                    <h4>PHP</h4>
+                    <p>Lógica y páginas dinámicas para la web.</p>
+                </article>
+                <article class="skill">
+                    <img src="img/laravel.svg" alt="" width="40" height="40">
+                    <h4>Laravel</h4>
+                    <p>Aplicaciones y API con PHP de forma ordenada.</p>
+                </article>
+            </div>
+
+            <h3>Cloud y Herramientas</h3>
+            <div class="tarjetas">
+                <article class="skill">
+                    <img src="img/git.svg" alt="" width="40" height="40">
+                    <h4>Git</h4>
+                    <p>Historial de cambios y trabajo en equipo.</p>
+                </article>
+                <article class="skill">
+                    <img src="img/aws.svg" alt="" width="40" height="40">
+                    <h4>AWS</h4>
+                    <p>Alojamiento y servicios en la nube.</p>
+                </article>
+                <article class="skill">
+                    <img src="img/docker.svg" alt="" width="40" height="40">
+                    <h4>Docker</h4>
+                    <p>Entornos consistentes con contenedores.</p>
+                </article>
+            </div>
+
         </section>
 
         <section id="contacto">
-            <h2>Sigueme en redes</h2>
+            <h2>Sígueme en redes</h2>
             <ul id="redes">
                 <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
                 <li><a href="#" target="_blank" rel="noopener">BlueSky</a></li>
                 <li><a href="#" target="_blank" rel="noopener">Threads</a></li>
                 <li><a href="#" target="_blank" rel="noopener">Github</a></li>
             </ul>
-            <a href="mailto:info@luvicode.com?subject=Cotización">Cotizar</a>
+            <a href="mailto:info@luvicode.com?subject=Cotización" class="boton">Cotizar</a>
         </section>
 
     </main>
+
+    
 
 
 
     <footer>
         <p>&copy; 2027 luvicode</p>
     </footer>
-    
+
 </body>
+
 </html>
